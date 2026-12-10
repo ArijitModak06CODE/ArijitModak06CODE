@@ -92,7 +92,9 @@
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="450" alt="GitHub Stats" />
+<img src="./profile/stats.svg" width="420" alt="GitHub Stats" />
+
+<img src="https://streak-stats.demolab.com?user=ArijitModak06CODE&theme=radical&hide_border=true&height=170&width=450" width="420" height="170" alt="GitHub Streak" />
 
 </div>
 
@@ -102,8 +104,13 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/arijit-modak--web26"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:arijitmodak19age@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/arijit-modak--web26">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:arijitmodak19age@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
 <br/><br/>
 
