@@ -92,7 +92,7 @@
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="420" alt="GitHub Stats" />
+<!-- <img src="./profile/stats.svg" width="420" alt="GitHub Stats" /> -->
 
 <img src="https://streak-stats.demolab.com?user=ArijitModak06CODE&theme=radical&hide_border=true&height=170&width=450" width="420" height="170" alt="GitHub Streak" />
 
